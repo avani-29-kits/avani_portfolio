@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 Avani Mitra | CSE Student & Data Scientist 🏆</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Background Music (SOOTHING - LOW VOLUME) -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+    
+    <!-- Music Control Button -->
+    <button id="musicToggle" class="music-btn">
+        <i class="fas fa-music"></i>
+        <span class="music-text">SOUND OFF</span>
+    </button>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Premium Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏆</span>
+                <span class="logo-text">AVANI<span class="logo-highlight">MITRA</span></span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">🏠 HOME</a>
+                <a href="#about" class="nav-link">👤 ABOUT</a>
+                <a href="#skills" class="nav-link">⚡ SKILLS</a>
+                <a href="#projects" class="nav-link">🎮 PROJECTS</a>
+                <a href="#contact" class="nav-link">📞 CONTACT</a>
+            </div>
+            <div class="menu-btn">
+                <div class="menu-btn__burger"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="badge-text">🎮 PLAYER 1 HAS ENTERED THE GAME 🎮</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">HEY, I'M</span>
+                    <span class="gradient-text">AVANI MITRA</span>
+                </h1>
+                <div class="hero-role">
+                    <span class="role-prefix">🏆 </span>
+                    <span class="role-highlight">BTech CSE | 3rd Year</span>
+                </div>
+                <p class="hero-desc">
+                    From Bhilai, Chhattisgarh 🇮🇳 | Bengali by heart 💙 | Coding since college started, now building real-world solutions that actually make a difference. I dance, I skate, I read, and most importantly - I BUILD.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="7">0</div>
+                        <div class="stat-label">Major Projects</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Coding Hours+</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="3">0</div>
+                        <div class="stat-label">College Year</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToContact()">
+                        CONNECT WITH ME <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-outline" onclick="scrollToProjects()">
+                        VIEW PROJECTS <i class="fas fa-gamepad"></i>
+                    </button>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/avani-29-kits" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-discord"></i> Avani_29_</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="game-controller">
+                    <div class="controller-card">
+                        <div class="controller-icon">🎮</div>
+                        <div class="controller-text">LEVEL: INTERMEDIATE</div>
+                        <div class="controller-progress">
+                            <div class="progress-fill-game" style="width: 65%"></div>
+                        </div>
+                        <div class="controller-stats">
+                            <span>XP: 6,500</span>
+                            <span>ACHIEVEMENTS: 7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-achievements">
+                    <div class="achieve-card">🏆 Smart Traffic</div>
+                    <div class="achieve-card delay-1">💨 Air Quality</div>
+                    <div class="achieve-card delay-2">📚 Student Manager</div>
+                    <div class="achieve-card delay-3">🧁 Bakery System</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>SCROLL DOWN</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-tagline">
+                <span class="tag">🏆 PLAYER PROFILE</span>
+                <div class="tag-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-left">
+                    <h2 class="section-title">Avani Mitra<br><span class="gradient-text">3rd Year CSE Student</span></h2>
+                    <p class="about-text">Hey! I'm Avani, a tech enthusiast from Bhilai, Chhattisgarh. Born Bengali, raised in the heart of India, and now studying Computer Science Engineering. I don't have thousands of coding hours (yet!), but I've got something better - REAL PROJECTS that solve actual problems.</p>
+                    <p class="about-text">When I'm not coding, you'll find me dancing (Bollywood is my jam 💃), skating around the neighborhood, or lost in a good book. I believe in building things that matter - from traffic management systems that could save lives to mental health tools for students like me.</p>
+                    <div class="about-highlights">
+                        <div class="highlight"><i class="fas fa-check-circle"></i> 7 Live Projects</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Problem Solver</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Data Science Enthusiast</div>
+                        <div class="highlight"><i class="fas fa-check-circle"></i> Prompt Engineering</div>
+                    </div>
+                    <div class="about-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"CODE OR DIE" - That's my mantra. Every line of code is a step toward something bigger.</p>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <div class="about-image-wrapper">
+                        <div class="about-image">
+                            <div class="image-emoji">🏆👩‍💻🏆</div>
+                        </div>
+                        <div class="image-badge">
+                            <i class="fas fa-certificate"></i> Future Data Scientist
+                        </div>
+                        <div class="experience-badge">
+                            <div class="exp-number">7</div>
+                            <div class="exp-text">Projects Built</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-tagline">
+                <span class="tag">⚡ SKILL TREE</span>
+                <div class="tag-line"></div>
+            </div>
+            <h2 class="section-title center">What's in <span class="gradient-text">My Arsenal</span></h2>
+            <div class="skills-marquee">
+                <div class="marquee-content">
+                    <span class="skill-pill">Python</span>
+                    <span class="skill-pill">SQL</span>
+                    <span class="skill-pill">HTML/CSS</span>
+                    <span class="skill-pill">JavaScript</span>
+                    <span class="skill-pill">Data Analysis</span>
+                    <span class="skill-pill">Prompt Engineering</span>
+                    <span class="skill-pill">Problem Solving</span>
+                    <span class="skill-pill">Team Leadership</span>
+                </div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card-pro">
+                    <div class="skill-header">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-progress-container">
+                        <div class="skill-progress-bar" data-progress="80"></div>
+                    </div>
+                    <div class="skill-percent">80%</div>
+                </div>
+                <div class="skill-card-pro">
+                    <div class="skill-header">
+                        <i class="fas fa-database"></i>
+                        <span>SQL</span>
+                    </div>
+                    <div class="skill-progress-container">
+                        <div class="skill-progress-bar" data-progress="75"></div>
+                    </div>
+                    <div class="skill-percent">75%</div>
+                </div>
+                <div class="skill-card-pro">
+                    <div class="skill-header">
+                        <i class="fab fa-js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-progress-container">
+                        <div class="skill-progress-bar" data-progress="70"></div>
+                    </div>
+                    <div class="skill-percent">70%</div>
+                </div>
+                <div class="skill-card-pro">
+                    <div class="skill-header">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Data Science</span>
+                    </div>
+                    <div class="skill-progress-container">
+                        <div class="skill-progress-bar" data-progress="65"></div>
+                    </div>
+                    <div class="skill-percent">65%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section - ALL 7 PROJECTS -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-tagline">
+                <span class="tag">🎮 QUEST LOG</span>
+                <div class="tag-line"></div>
+            </div>
+            <h2 class="section-title center">Completed <span class="gradient-text">Missions</span></h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">ALL (7)</button>
+                <button class="filter-btn" data-filter="ai">AI/DATA</button>
+                <button class="filter-btn" data-filter="web">WEB APPS</button>
+                <button class="filter-btn" data-filter="system">SYSTEMS</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card-pro" data-category="ai">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">⭐ FLAGSHIP</div>
+                    <div class="project-content">
+                        <h3>🚦 Smart Traffic Light Management</h3>
+                        <p>AI-powered traffic system that reduces congestion by 40% using real-time data analysis and smart signal timing.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>IoT</span>
+                            <span>Data Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="ai">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">🌿 IMPACT</div>
+                    <div class="project-content">
+                        <h3>💨 Air Quality Monitoring System</h3>
+                        <p>Real-time air quality tracker with alerts and health recommendations. Helps citizens stay informed about pollution levels.</p>
+                        <div class="project-tech">
+                            <span>Sensors</span>
+                            <span>Data Viz</span>
+                            <span>IoT</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">🆘 SOCIAL</div>
+                    <div class="project-content">
+                        <h3>🚑 Emergency Triad Website</h3>
+                        <p>One-stop emergency resource platform connecting users to hospitals, police, and fire services instantly.</p>
+                        <div class="project-tech">
+                            <span>HTML/CSS</span>
+                            <span>JS</span>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">📚 UTILITY</div>
+                    <div class="project-content">
+                        <h3>📱 Student Manager App</h3>
+                        <p>Complete student management system with attendance tracking, grade management, and parent communication.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="system">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">🧁 FUN</div>
+                    <div class="project-content">
+                        <h3>🧁 Bakery Management System</h3>
+                        <p>Complete POS and inventory system for a local bakery. Manages orders, ingredients, and sales reports.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>SQLite</span>
+                            <span>Tkinter</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="ai">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">📊 ANALYTICS</div>
+                    <div class="project-content">
+                        <h3>📈 Exam Stress Level Prediction</h3>
+                        <p>ML model that predicts student stress levels based on study patterns, sleep hours, and past performance.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Data Science</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card-pro" data-category="web">
+                    <div class="project-image-wrapper">
+                        <div class="project-image-overlay">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="project-badge">🎂 PERSONAL</div>
+                    <div class="project-content">
+                        <h3>🎂 Birthday Card Website</h3>
+                        <p>Interactive birthday card with animations and music. Made for a friend's special day - got me into web dev!</p>
+                        <div class="project-tech">
+                            <span>HTML/CSS</span>
+                            <span>JS</span>
+                            <span>Animations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-tagline">
+                <span class="tag">📞 SEND A MESSAGE</span>
+                <div class="tag-line"></div>
+            </div>
+            <div class="contact-wrapper-pro">
+                <div class="contact-left">
+                    <h2 class="section-title">Let's <span class="gradient-text">Connect!</span></h2>
+                    <p class="contact-desc">Whether you want to collaborate on a project, need help with code, or just want to geek out about data science - I'm always down for a conversation!</p>
+                    <div class="contact-methods">
+                        <div class="method">
+                            <div class="method-icon"><i class="fab fa-github"></i></div>
+                            <div class="method-info">
+                                <h4>GitHub</h4>
+                                <p>github.com/avani-29-kits</p>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fab fa-discord"></i></div>
+                            <div class="method-info">
+                                <h4>Discord</h4>
+                                <p>Avani_29_</p>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="method-info">
+                                <h4>Location</h4>
+                                <p>Bhilai, Chhattisgarh, India 🇮🇳</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form id="contactForm" class="contact-form-pro" action="https://formspree.io/f/xpqedbza" method="POST">
+                        <div class="input-group">
+                            <input type="text" name="name" required>
+                            <label>Your Name *</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" name="email" required>
+                            <label>Your Email *</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea name="message" rows="4" required></textarea>
+                            <label>Your Message *</label>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            SEND MESSAGE 🚀
+                            <div class="btn-glow"></div>
+                        </button>
+                        <div id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-pro">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">🏆 AVANI<span>MITRA</span></div>
+                <p>"CODE OR DIE" - Building solutions, one line at a time.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Avani Mitra | From Bhilai, with 💙 | BTech CSE 3rd Year</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
